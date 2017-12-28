@@ -14,10 +14,10 @@ File chooser
 
 [![](https://raw.githubusercontent.com/wiki/TomaszGasior/gtk3-mushrooms/screenshots/file-chooser-search.png)](https://raw.githubusercontent.com/wiki/TomaszGasior/gtk3-mushrooms/screenshots/file-chooser-search.png)
 
-Smaller Adwaita
+Message dialog
 ---
 
-[![](https://raw.githubusercontent.com/wiki/TomaszGasior/gtk3-mushrooms/screenshots/smaller-adwaita.png)](https://raw.githubusercontent.com/wiki/TomaszGasior/gtk3-mushrooms/screenshots/smaller-adwaita.png)
+[![](https://raw.githubusercontent.com/wiki/TomaszGasior/gtk3-mushrooms/screenshots/message-dialog.png)](https://raw.githubusercontent.com/wiki/TomaszGasior/gtk3-mushrooms/screenshots/message-dialog.png)
 
 Buttons and menus icons
 ---
@@ -28,3 +28,8 @@ Print dialog
 ---
 
 [![](https://raw.githubusercontent.com/wiki/TomaszGasior/gtk3-mushrooms/screenshots/print-dialog.png)](https://raw.githubusercontent.com/wiki/TomaszGasior/gtk3-mushrooms/screenshots/print-dialog.png)
+
+Smaller Adwaita
+---
+
+[![](https://raw.githubusercontent.com/wiki/TomaszGasior/gtk3-mushrooms/screenshots/smaller-adwaita.png)](https://raw.githubusercontent.com/wiki/TomaszGasior/gtk3-mushrooms/screenshots/smaller-adwaita.png)
