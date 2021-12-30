@@ -2,6 +2,8 @@ After installing `gtk3-classic`, support for alternating row colours in tree vie
 
 _Thanks to [@thesquash](https://github.com/lah7/gtk3-classic/pull/42) for bringing back this feature!_
 
+[![](https://raw.githubusercontent.com/wiki/lah7/gtk3-classic/screenshots/treeview-alt-rows.png)](https://raw.githubusercontent.com/wiki/lah7/gtk3-classic/screenshots/treeview-alt-rows.png)
+
 ## Adding the snippet
 
 Create the file at `~/.config/gtk-3.0/gtk.css`. If it already exists, add your changes at the bottom.
