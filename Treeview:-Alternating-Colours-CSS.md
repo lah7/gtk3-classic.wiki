@@ -47,6 +47,10 @@ treeview.view.sorted:selected {
     background-color: @theme_selected_bg_color;
     color: @theme_selected_fg_color;
 }
+
+.caja-side-pane treeview.view.even:not(:selected) {
+    background-color: #ffffff;
+}
 ```
 
 ### Ambiant-MATE-Dark
@@ -70,6 +74,10 @@ treeview.view:selected,
 treeview.view.sorted:selected {
     background-color: @selected_bg_color;
 }
+
+.caja-side-pane treeview.view.even:not(:selected) {
+    background-color: @base_color;
+}
 ```
 
 ### Yaru-MATE-dark
@@ -92,6 +100,10 @@ treeview.view.sorted.even {
 treeview.view:selected,
 treeview.view.sorted:selected {
     background-color: @theme_selected_bg_color;
+}
+
+.caja-side-pane treeview.view.even:not(:selected) {
+    background-color: @base_color;
 }
 ```
 
