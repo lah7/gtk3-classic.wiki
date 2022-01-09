@@ -19,8 +19,10 @@ If you're experienced with GTK theming, these are the additional classes:
 * `treeview.view`
 * `treeview.view.even`
 * `treeview.view.odd`
-* `treeview.view.sorted.even`
-* `treeview.view.sorted.odd`
+* `treeview.view.sorted`
+* `treeview.view.first`
+* `treeview.view.last`
+
 
 ## Themes
 
