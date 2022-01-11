@@ -1,0 +1,75 @@
+`quilt` is used for managing multiple patches. Here's a rough guide on using it.
+
+## Set up
+
+1. Clone this repository
+
+    ```bash
+    git clone https://github.com/lah7/gtk3-classic
+    cd gtk3-classic
+    ```
+
+1. Download and extract GTK's source code
+
+    ```bash
+    source PKGBUILD
+    wget "https://download.gnome.org/sources/gtk+/${pkgver%.*}/gtk+-$_gtkver.tar.xz"
+    tar -xJf gtk+-$_gtkver.tar.xz
+    cd gtk*
+    ```
+
+1. Tell `quilt` where the patches are stored
+
+       export QUILT_PATCHES=../
+
+
+## New Patch
+
+1. Apply all existing patches first
+
+       quilt push -a
+
+1. Create the patch - see existing patches for suggested naming convention.
+
+       quilt new name_of_new.patch
+
+1. Tell `quilt` which files you wish to change.
+
+       quilt add patch/to/gtkfile.c
+
+1. Modify the file.
+
+1. Save the patch
+
+       quilt refresh
+
+1. (Optional) Confirm the diff looks good
+
+       quilt diff
+
+1. If this is to be proposed to our repository, commit, push to your fork and open a pull request.
+
+
+## Cheatsheet
+
+1. Unpatch everything in source code
+
+       quilt pop -a
+
+1. Patch everything in source code
+
+       quilt push -a
+
+1. List all patches and current patch
+
+       quilt series
+
+1. Refresh current patch. Useful for different GTK versions, but watch out for "fuzzy" changes as they could potentially be lost.
+
+       quilt refresh
+
+
+## Further Reading
+
+* [Quilt Manual](https://linux.die.net/man/1/quilt)
+* [Debian's "Using Quilt"](https://wiki.debian.org/UsingQuilt)
