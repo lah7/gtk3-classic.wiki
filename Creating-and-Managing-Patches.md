@@ -1,6 +1,6 @@
 `quilt` is used for managing multiple patches. Here's a rough guide on using it.
 
-## Set up
+## Preparations
 
 1. Clone this repository
 
