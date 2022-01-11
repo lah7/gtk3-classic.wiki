@@ -9,4 +9,5 @@
 
 ### Development
 
+* [Using the GTK Debugger](https://github.com/lah7/gtk3-classic/wiki/Debugging-GTK)
 * [How to create and edit patches](https://github.com/lah7/gtk3-classic/wiki/Creating-and-Managing-Patches)
