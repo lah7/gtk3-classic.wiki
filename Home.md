@@ -1,8 +1,12 @@
 ### About this project
 
-* [See the README](https://github.com/lah7/gtk3-classic/blob/master/README.md)
-* [Before & After Screenshots](https://github.com/lah7/gtk3-classic/wiki/Screenshots)
+* [README](https://github.com/lah7/gtk3-classic/blob/master/README.md)
+* [Comparison Screenshots](https://github.com/lah7/gtk3-classic/wiki/Screenshots)
 
-### Post-Installation
+### Things to do after installing
 
-* [Add a CSS snippet for alternating row colours](https://github.com/lah7/gtk3-classic/wiki/Treeview:-Alternating-Colours-CSS)
+* [Enable alternating row colours](https://github.com/lah7/gtk3-classic/wiki/Treeview:-Alternating-Colours-CSS)
+
+### Development
+
+* [How to create and edit patches](https://github.com/lah7/gtk3-classic/wiki/Creating-and-Managing-Patches)
