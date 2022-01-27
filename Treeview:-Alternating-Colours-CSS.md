@@ -55,12 +55,14 @@ treeview.view.sorted:selected {
 }
 ```
 
-### Ambiant-MATE-Dark
+### Alternate / Ambiant-MATE-Dark
+Includes the hover effect found in Ambiant/Radiant-MATE themes.
+
 ```css
 /* Treeview styling */
 treeview.view {
     background-color: @base_color;
-    color: #fff;
+    color: @fg_color;
 }
 
 treeview.view.even,
@@ -72,13 +74,22 @@ treeview.view.sorted.even {
     background-color: shade(@base_color, 0.8);
 }
 
+treeview.view:hover,
+treeview.view.even:hover,
+treeview.view.odd:hover {
+    background-color: shade(@selected_bg_color, 1.75);
+}
+
 treeview.view:selected,
+treeview.view.odd:selected,
+treeview.view.even:selected,
 treeview.view.sorted:selected {
     background-color: @selected_bg_color;
 }
 
-.caja-side-pane treeview.view.even:not(:selected) {
-    background-color: @base_color;
+.caja-side-pane treeview.view:not(:selected) {
+    background-color: shade(@base_color, 0.925);
+    color: @fg_color;
 }
 ```
 
