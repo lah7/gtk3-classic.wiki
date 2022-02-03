@@ -1,6 +1,6 @@
 `quilt` is used for managing multiple patches. Here's a rough guide on using it.
 
-## Preparations
+## Prerequisites
 
 1. Clone this repository
 
@@ -37,7 +37,7 @@
 
        quilt add patch/to/gtkfile.c
 
-1. Modify the file.
+1. Modify the file
 
 1. Save the patch
 
@@ -47,7 +47,25 @@
 
        quilt diff
 
-1. If this is to be proposed to our repository, commit, push to your fork and open a pull request.
+1. If this is to be proposed to our repository: Use `git` to commit, push to your fork and open a pull request.
+
+## Edit Patch
+
+1. Repeat this command until you reach the desired patch to modify.
+
+       quilt push
+
+    For a reminder where you are in the series:
+
+       quilt series
+
+1. Modify the source code with the desired changes
+
+1. Save the changes
+
+       quilt refresh
+
+1. If this is to be proposed to our repository: Use `git` to commit, push to your fork and open a pull request.
 
 
 ## Cheatsheet
