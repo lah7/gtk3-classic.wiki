@@ -15,13 +15,14 @@
     source PKGBUILD
     wget "https://download.gnome.org/sources/gtk+/${pkgver%.*}/gtk+-$_gtkver.tar.xz"
     tar -xJf gtk+-$_gtkver.tar.xz
-    cd gtk*
     ```
 
 1. Tell `quilt` where the patches are stored
 
-       export QUILT_PATCHES=../
-
+    ```bash
+    cd gtk*
+    export QUILT_PATCHES=../
+    ```
 
 ## New Patch
 
@@ -35,7 +36,7 @@
 
 1. Tell `quilt` which file(s) you wish to change.
 
-       quilt add patch/to/gtkfile.c
+       quilt add gtk/gtkentry.c
 
 1. Modify the file(s)
 
