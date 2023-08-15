@@ -33,19 +33,19 @@
 
        quilt new name_of_new.patch
 
-1. Tell `quilt` which files you wish to change.
+1. Tell `quilt` which file(s) you wish to change.
 
        quilt add patch/to/gtkfile.c
 
-1. Modify the file
+1. Modify the file(s)
+
+1. Confirm the diff looks good
+
+       quilt diff
 
 1. Save the patch
 
        quilt refresh
-
-1. (Optional) Confirm the diff looks good
-
-       quilt diff
 
 1. If this is to be proposed to our repository: Use `git` to commit, push to your fork and open a pull request.
 
