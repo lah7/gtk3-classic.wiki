@@ -1,6 +1,6 @@
 See how these patches change GTK3's behaviour and appearance.
 
-*Click image to see it in full size. On the left side original GTK3, on the right side GTK3 with my patches.*
+*Click image to see it in full size. On the left side is original `gtk3`. On the right side `gtk3-classic`.*
 
 Disabled CSDs
 ---
