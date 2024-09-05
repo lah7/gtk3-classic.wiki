@@ -1,9 +1,9 @@
-For some applications, you may wish to consider the downgrading (and pinning) older versions which are not affected by [double window controls](https://github.com/lah7/gtk3-classic/issues/32).
+For some applications, you may wish to consider the downgrading (and pinning) to an older version which doesn't have [double window controls](https://github.com/lah7/gtk3-classic/issues/32) or were the last version based on GTK 3.
 
 This page is purely for informational purposes. Downgrade at your own risk!
 
 ### Arch Linux
-Older packages can be acquired from [archive.archlinux.org/packages](https://archive.archlinux.org/packages/). While rolling releases generally discourage downgraded packages, GNOME programs seem independent enough to not cause any breakages. Other GTK apps could stop working if they depend on shared libraries, in which case you'll need to accept their GTK 4 fate. 
+Older packages can be acquired from [archive.archlinux.org/packages](https://archive.archlinux.org/packages/). While rolling releases generally discourage downgraded packages, GNOME programs seem independent enough to not cause any breakages. What works for me may not for you. Other GTK apps could stop working if they depend on shared libraries, in which case you'll need to accept their fate to upgrade to using GTK 4.
 
 To prevent packages from being upgraded again, add them to the `IgnorePkg` line in `/etc/pacman.conf`.
 
