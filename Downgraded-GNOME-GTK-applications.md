@@ -1,0 +1,25 @@
+For some applications, you may wish to consider the downgrading (and pinning) older versions which are not affected by [double window controls](https://github.com/lah7/gtk3-classic/issues/32).
+
+This page is purely for informational purposes. Downgrade at your own risk!
+
+### Arch Linux
+Older packages can be acquired from [archive.archlinux.org/packages](https://archive.archlinux.org/packages/). While rolling releases generally discourage downgraded packages, GNOME programs seem independent enough to not cause any breakages. Other GTK apps could stop working if they depend on shared libraries, in which case you'll need to accept their GTK 4 fate. 
+
+To prevent packages from being upgraded again, add them to the `IgnorePkg` line in `/etc/pacman.conf`.
+
+## Downgraded GNOME apps
+
+| Package             | Version  | Description         | 
+| ------------------- | -------- | ------------------- |
+| adwaita-cursors     | 44.0     | Last version with the older Adwaita black/white cursor theme.
+| gnome-disk-utility  | 3.38.2   | Manage disks, partitions and view SMART data.
+| ghex                | 3.41.1   | Hex editor
+| meld                | 3.20.4   | Diff viewer
+| zenity              | 3.44.2   | Continue using GTK 3 "traditional" looking dialog boxes, as used by scripts.
+
+
+## Downgraded GTK apps
+
+| Package             | Version  | Description         | 
+| ------------------- | -------- | ------------------- |
+| handbrake           | 1.7.3    | Last version to use GTK 3.
