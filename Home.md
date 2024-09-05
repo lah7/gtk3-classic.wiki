@@ -6,6 +6,7 @@
 ### Things to do after installing
 
 * [Enable alternating row colours](https://github.com/lah7/gtk3-classic/wiki/Treeview:-Alternating-Colours-CSS)
+* [Downgrade GNOME/GTK apps](https://github.com/lah7/gtk3-classic/wiki/Downgraded-GNOME-GTK-applications)
 
 ### Development
 
