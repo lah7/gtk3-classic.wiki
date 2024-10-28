@@ -23,3 +23,10 @@ To prevent packages from being upgraded again, add them to the `IgnorePkg` line 
 | Package             | Version  | Description         | 
 | ------------------- | -------- | ------------------- |
 | handbrake           | 1.7.3    | Last version to use GTK 3.
+
+
+## Other apps
+
+* **Inkscape 1.4** replaced context menus with popovers [(#117)](https://github.com/lah7/gtk3-classic/issues/117)
+  * Downgrade not possible due to dependencies. Rebuild may be possible.
+  * [Consider AppImage for 1.3.2](https://inkscape.org/release/inkscape-1.3.2/gnulinux/appimage/), but it will use the bundled GTK (e.g. it won't use the patched file dialog)
