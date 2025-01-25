@@ -20,7 +20,7 @@
 1. Tell `quilt` where the patches are stored
 
     ```bash
-    cd gtk*
+    cd gtk-*/
     export QUILT_PATCHES=../
     ```
 
