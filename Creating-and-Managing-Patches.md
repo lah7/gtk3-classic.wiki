@@ -14,7 +14,7 @@
     ```bash
     source PKGBUILD
     wget "https://gitlab.gnome.org/GNOME/gtk/-/archive/$_gtkver/gtk-$_gtkver.tar.gz"
-    tar -xzf gtk-$_gtkver.tar.xz
+    tar -xzf gtk-$_gtkver.tar.gz
     ```
 
 1. Tell `quilt` where the patches are stored
