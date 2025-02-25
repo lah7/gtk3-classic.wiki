@@ -7,6 +7,9 @@ Older packages can be acquired from [archive.archlinux.org/packages](https://arc
 
 To prevent packages from being upgraded again, add them to the `IgnorePkg` line in `/etc/pacman.conf`.
 
+### Debian Linux and close derivatives
+Older packages can be acquired from [snapshot.debian.org](https://snapshot.debian.org/). Mixing and matching release levels (stable, unstable, testing, etc.) is unsupported.
+
 ## Downgraded GNOME apps
 
 | Package             | Version  | Description         | 
@@ -16,13 +19,14 @@ To prevent packages from being upgraded again, add them to the `IgnorePkg` line 
 | ghex                | 3.41.1   | Hex editor
 | meld                | 3.20.4   | Diff viewer
 | zenity              | 3.44.2   | Continue using GTK 3 "traditional" looking dialog boxes, as used by scripts.
-
+| simple-scan         | 44.0     | A frontend for SANE scanner backend software
 
 ## Downgraded GTK apps
 
 | Package             | Version  | Description         | 
 | ------------------- | -------- | ------------------- |
 | handbrake           | 1.7.3    | Last version to use GTK 3.
+| krb5-auth-dialog    | 3.26.1   | While newer versions still use GTK3, this version is the last one with a system tray icon.
 
 
 ## Other apps
