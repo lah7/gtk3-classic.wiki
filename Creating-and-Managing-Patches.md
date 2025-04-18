@@ -54,9 +54,9 @@
 
 1. Repeat this command until you reach the desired patch to modify.
 
-       quilt push
+       quilt push name_of_patch.patch
 
-    For a reminder where you are in the series:
+    To visualise where you are in the series:
 
        quilt series
 
